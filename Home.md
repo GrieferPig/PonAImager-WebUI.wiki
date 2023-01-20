@@ -4,8 +4,6 @@ TODO: refer to [this guide](https://cdn.discordapp.com/attachments/7041078514210
 
 # License info
 
-(Adapted from [pony-diffusion](https://huggingface.co/AstraliteHeart/pony-diffusion))
-
 ## License
 
 This model is open access and available to all, with a CreativeML OpenRAIL-M license further specifying rights and usage. The CreativeML OpenRAIL License specifies:
