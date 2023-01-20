@@ -153,5 +153,3 @@ npm run dryStart
 ```
 
 If there's no errors, congratulations! Your server is ready on [127.0.0.1](http://127.0.0.1)! If there's an error, please google it or post a issue in the project's repository.
-
-> If you saw errors like "Fetching 15 files...", it is not an error, it's downloading the model you specified.
