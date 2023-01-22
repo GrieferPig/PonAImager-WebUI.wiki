@@ -131,7 +131,7 @@ Here's another example running a local model under the folder "good-model" runni
 python3 pytorch.py --modelId "good-model" hi mom
 ```
 
-For more information about the arguments, see [CLI Interface](cli_interface).
+For more information about the arguments, see [CLI Interface](CLI-Interface).
 
 ## A smol fix
 
