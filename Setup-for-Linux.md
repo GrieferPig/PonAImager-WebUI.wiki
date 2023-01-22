@@ -31,7 +31,7 @@ If your card does not meet these requirements, CPU inference is your only choice
 
 ### Software
 
-- If you're using GPU acceleation, it is suggested that you install the latest GPU driver to prevent bizarre compactibility issues and have the maximum performance. For driver installation, google it, it's easy. (actually not on Linux since finding an appropriate driver with the correct kernel can be a headache, that's why I recommend Windows if you want to use GPU acceleration)
+- If you're using GPU acceleation, it is suggested that you install the latest GPU driver to prevent bizarre compactibility issues and have the maximum performance. For driver installation, google it, it's easy. (actually not on Linux since finding an appropriate driver for the correct kernel can be a headache, that's why I recommend Windows if you want to use GPU acceleration)
 
 Also, you need to install
 
