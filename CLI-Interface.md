@@ -2,6 +2,8 @@
 
 PonAImager also has a CLI interface written in Python, which can be found in `src/pytorch.py`. It is recommended to test your setup with this script first since it also downloads models from the Internet, which can be a really long process. Once the model is downloaded, it is cached on the disk so you won't need to download it again.
 
+> This CLI interface does not use configurations inside config.json
+
 ```bash
 $ cd ~/PonAIMager/src
 $ python3 pytorch.py -h
