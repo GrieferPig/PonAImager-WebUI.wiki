@@ -34,7 +34,7 @@ The filename of your output image
 
 > Type: String
 
-The model ID (on HuggingFace) / local path to use (Local path is relative to the project's root directory)
+The model ID (on HuggingFace) / local path to use (Local path is relative to the directory your shell is in)
 
 ---
 
