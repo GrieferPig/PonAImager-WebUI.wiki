@@ -96,7 +96,7 @@ cd frontend
 npm i
 ```
 
-If you're using GPU acceleration or you want to enable some optimizations (they're off by default), refer to [Configure](configure) section to see all available options for configuration.
+If you're using GPU acceleration or you want to enable some optimizations (they're off by default), refer to [Configure](Configure) section to see all available options for configuration.
 
 Aaaaaaand done! Now you should be able to draw AI pics but hold on a second...
 
