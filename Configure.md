@@ -239,3 +239,9 @@ HTTP(S) proxy to use while downloading model
 Disable NSFW checker
 
 > Boolean, default: true
+
+#### random-prompt-list
+
+A string array of prompts to be randomly filled into the prompt textfield when the user clicked the dice button
+
+> String array, default: ["Specify an example prompt list in config"]
