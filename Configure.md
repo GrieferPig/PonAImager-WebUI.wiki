@@ -1,6 +1,6 @@
 # Configure
 
-The configuration file is albeit optional, but recommended to create before the program's first run. Using a custom configuration file may increase efficiency and uses the full potential of your hardware.
+The configuration file is albeit optional, but recommended to create before the program's first run. Using a custom configuration file may also increase efficiency and uses the full potential of your hardware.
 
 To create a configuration file, simply duplicate the example.json and rename it to config.json. The values in example.json are default values taken by the program, you may edit them to fit your setup and needs. You may also remove entries in this config to be replaced by defaults once the config is loaded.
 
